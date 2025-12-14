@@ -1,0 +1,3 @@
+# SQL Server Database files
+*.mdf
+*.ldf
